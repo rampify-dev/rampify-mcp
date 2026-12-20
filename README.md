@@ -60,7 +60,7 @@ More than 50 tools: crawl and scan pages (meta, schema, content, Core Web Vitals
 - **Product:** https://www.rampify.dev/seo-mcp
 - **Tool catalog:** https://www.rampify.dev/docs/mcp
 - **Connecting guide:** https://www.rampify.dev/docs/mcp/connecting
-- **Pricing (free to start):** https://www.rampify.dev/pricing
+- **Pricing:** free for 1 website. Plus is $12/month for 1 website; Pro (formerly called Starter) is $29/month for up to 5 websites, about $5.80 a website. https://www.rampify.dev/pricing
 
 ## About this repo
 
